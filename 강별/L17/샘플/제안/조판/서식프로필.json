@@ -1,0 +1,1779 @@
+{
+ "source": "C:/Users/<사용자>\\.aside\\u\\0\\sessions\\2026-12-10_tQxK2vR2qySYbrGr\\tmp\\rfp.hwpx",
+ "page": {
+  "width_mm": 210.0,
+  "height_mm": 297.0,
+  "margin_mm": {
+   "left": 20.0,
+   "right": 20.0,
+   "top": 15.0,
+   "bottom": 15.0,
+   "header": 13.0,
+   "footer": 7.0
+  }
+ },
+ "styles": [
+  {
+   "id": 0,
+   "name": "바탕글",
+   "used": 4003,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한컴바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 1,
+   "name": "개요 2",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 3.5,
+    "indent_mm": -2.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 2,
+   "name": "개요 3",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 7.1,
+    "indent_mm": -2.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 3,
+   "name": "쪽 번호",
+   "used": 5,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양견고딕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 4,
+   "name": "네모",
+   "used": 0,
+   "char": {
+    "size_pt": 16.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태고딕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 5,
+   "name": "동그라미",
+   "used": 0,
+   "char": {
+    "size_pt": 14.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 5.68,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 6,
+   "name": "줄",
+   "used": 0,
+   "char": {
+    "size_pt": 14.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 7,
+   "name": "로마",
+   "used": 0,
+   "char": {
+    "size_pt": 18.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "양재 다운명조M"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 19.84,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 8,
+   "name": "번호",
+   "used": 0,
+   "char": {
+    "size_pt": 15.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "180%",
+    "left_mm": 0.0,
+    "indent_mm": 5.3,
+    "before_pt": 8.52,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 9,
+   "name": "괄호번호",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "155%",
+    "left_mm": 13.9,
+    "indent_mm": -6.9,
+    "before_pt": 2.84,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 10,
+   "name": "표내용",
+   "used": 3,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 11,
+   "name": "ㅇ",
+   "used": 0,
+   "char": {
+    "size_pt": 15.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "#신문명조"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 7.1,
+    "indent_mm": 0.0,
+    "before_pt": 5.68,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 12,
+   "name": "선그리기",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 13,
+   "name": "아라비아",
+   "used": 1,
+   "char": {
+    "size_pt": 16.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 디나루"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "200%",
+    "left_mm": 0.0,
+    "indent_mm": 5.3,
+    "before_pt": 11.32,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 14,
+   "name": "짝대기",
+   "used": 4,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 13.2,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 15,
+   "name": "제목 가)",
+   "used": 9,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕체"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 3.5,
+    "indent_mm": -7.1,
+    "before_pt": 5.68,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 16,
+   "name": "가.",
+   "used": 0,
+   "char": {
+    "size_pt": 14.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "165%",
+    "left_mm": 8.8,
+    "indent_mm": -9.5,
+    "before_pt": 5.68,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 17,
+   "name": "줄12",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 19.4,
+    "indent_mm": -4.3,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 18,
+   "name": "제목 1 / 2 / 3",
+   "used": 0,
+   "char": {
+    "size_pt": 20.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 19,
+   "name": "본문(신명 신명조11)",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "162%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 20,
+   "name": "별표",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 중고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 21,
+   "name": "(3)",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "신명 태명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "155%",
+    "left_mm": 13.9,
+    "indent_mm": -6.9,
+    "before_pt": 2.84,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 22,
+   "name": "1. 내용",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "180%",
+    "left_mm": 5.3,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 23,
+   "name": "본문",
+   "used": 10,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 5.3,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 24,
+   "name": "문서",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 25,
+   "name": "- 양식",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 18.8,
+    "indent_mm": -3.2,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 26,
+   "name": "개요 6",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 27,
+   "name": "1.본문",
+   "used": 3,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "200%",
+    "left_mm": 9.7,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 28,
+   "name": "1.1본문",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "200%",
+    "left_mm": 15.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 29,
+   "name": "1.1",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "신명 순명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "200%",
+    "left_mm": 7.1,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 30,
+   "name": "1.",
+   "used": 0,
+   "char": {
+    "size_pt": 14.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "신명 순명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "200%",
+    "left_mm": 3.5,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 31,
+   "name": " 동글",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "200%",
+    "left_mm": 9.7,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 5.68
+   }
+  },
+  {
+   "id": 32,
+   "name": "그림제목",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "휴먼고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 33,
+   "name": "개요 1",
+   "used": 8,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": -2.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 34,
+   "name": "본문(세부)",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "180%",
+    "left_mm": 8.8,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 35,
+   "name": "    가.",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.4,
+    "indent_mm": 0.0,
+    "before_pt": 10.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 36,
+   "name": "□",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 10.0,
+    "after_pt": 5.0
+   }
+  },
+  {
+   "id": 37,
+   "name": "본문 1",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "180%",
+    "left_mm": 0.0,
+    "indent_mm": -4.9,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 38,
+   "name": "개요 4",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 39,
+   "name": "각주내용(신명조9)",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "140%",
+    "left_mm": 3.5,
+    "indent_mm": -7.1,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 40,
+   "name": "머리말",
+   "used": 2,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "굴림"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "150%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 41,
+   "name": "  -",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 4.9,
+    "indent_mm": -3.2,
+    "before_pt": 0.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 42,
+   "name": "○",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": -7.0,
+    "before_pt": 7.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 43,
+   "name": "     ․",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 7.1,
+    "indent_mm": -3.9,
+    "before_pt": 0.0,
+    "after_pt": 3.0
+   }
+  },
+  {
+   "id": 44,
+   "name": "각주",
+   "used": 0,
+   "char": {
+    "size_pt": 9.48,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": -4.7,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 45,
+   "name": "표머리",
+   "used": 0,
+   "char": {
+    "size_pt": 10.5,
+    "bold": false,
+    "color": "#000000",
+    "font": "HY중고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "140%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 46,
+   "name": "제1장",
+   "used": 31,
+   "char": {
+    "size_pt": 18.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "200%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 47,
+   "name": "xl228",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "돋움"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 48,
+   "name": "xl227",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "돋움"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 49,
+   "name": "MS바탕글",
+   "used": 4,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 50,
+   "name": "네모스탈",
+   "used": 1,
+   "char": {
+    "size_pt": 15.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 3.5,
+    "indent_mm": 0.0,
+    "before_pt": 12.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 51,
+   "name": "   □",
+   "used": 0,
+   "char": {
+    "size_pt": 15.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": -8.8,
+    "before_pt": 14.16,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 52,
+   "name": "표안_대시_1단계",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "150%",
+    "left_mm": 0.5,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 53,
+   "name": "표 안",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "100%",
+    "left_mm": 0.7,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 54,
+   "name": "xl70",
+   "used": 11,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "HCI Poppy"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 55,
+   "name": "td",
+   "used": 9,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 56,
+   "name": "본문_들여쓰기",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "145%",
+    "left_mm": 0.0,
+    "indent_mm": -3.5,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 57,
+   "name": "xl76",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 58,
+   "name": "xl68",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 59,
+   "name": "xl71",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#333333",
+    "font": "돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 60,
+   "name": "xl72",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 61,
+   "name": "xl74",
+   "used": 1,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 62,
+   "name": "xl69",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 63,
+   "name": "xl67",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 64,
+   "name": "[번호]그림제목",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양중고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 65,
+   "name": "수정",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "한양중고딕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "140%",
+    "left_mm": 0.0,
+    "indent_mm": -6.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 66,
+   "name": "표안 동그라미",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "130%",
+    "left_mm": 0.7,
+    "indent_mm": -3.7,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 67,
+   "name": "메모",
+   "used": 0,
+   "char": {
+    "size_pt": 9.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 68,
+   "name": "앞쪽",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "RIGHT",
+    "line_spacing": "130%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 69,
+   "name": "법령기본스타일",
+   "used": 0,
+   "char": {
+    "size_pt": 14.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "230%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 70,
+   "name": "법령안_무기호",
+   "used": 0,
+   "char": {
+    "size_pt": 14.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "230%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 71,
+   "name": "빨강이",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#FF0000",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": -13.9,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 72,
+   "name": "표안스타일보라색",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#CA56A7",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "115%",
+    "left_mm": 1.4,
+    "indent_mm": -6.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 73,
+   "name": "개요 7",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "한양신명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 21.2,
+    "indent_mm": -2.6,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 74,
+   "name": "1.제목",
+   "used": 0,
+   "char": {
+    "size_pt": 18.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "HY울릉도B"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 2.8,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 75,
+   "name": "①제목",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "바탕"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "180%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 76,
+   "name": "본문ㅇ",
+   "used": 0,
+   "char": {
+    "size_pt": 13.0,
+    "bold": false,
+    "color": "#CA56A7",
+    "font": "휴먼명조"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": -9.9,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 77,
+   "name": "xl73",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#FF0000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 78,
+   "name": "xl75",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#FF0000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 79,
+   "name": "xl81",
+   "used": 1,
+   "char": {
+    "size_pt": 11.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 80,
+   "name": "xl80",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 81,
+   "name": "xl79",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 82,
+   "name": "xl82",
+   "used": 0,
+   "char": {
+    "size_pt": 10.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 83,
+   "name": "표 본문",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 84,
+   "name": "표 내용 글자",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "휴먼고딕"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 85,
+   "name": "표 첫줄",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": true,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 86,
+   "name": "점 표본문",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "함초롬돋움"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 87,
+   "name": "ㅇ 본문",
+   "used": 0,
+   "char": {
+    "size_pt": 12.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "돋움"
+   },
+   "para": {
+    "align": "JUSTIFY",
+    "line_spacing": "160%",
+    "left_mm": 5.3,
+    "indent_mm": 0.0,
+    "before_pt": 3.0,
+    "after_pt": 5.0
+   }
+  },
+  {
+   "id": 88,
+   "name": "xl65",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "돋움"
+   },
+   "para": {
+    "align": "CENTER",
+    "line_spacing": "160%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  },
+  {
+   "id": 89,
+   "name": "xl31060",
+   "used": 0,
+   "char": {
+    "size_pt": 11.0,
+    "bold": false,
+    "color": "#000000",
+    "font": "맑은 고딕"
+   },
+   "para": {
+    "align": "LEFT",
+    "line_spacing": "100%",
+    "left_mm": 0.0,
+    "indent_mm": 0.0,
+    "before_pt": 0.0,
+    "after_pt": 0.0
+   }
+  }
+ ],
+ "guide": [
+  "ㅇ 협력단 : 본 용역의 발주기관인 한국국제협력단(KOICA)의 약어",
+  "ㅇ 줄간격 160%, 좌우여백 25㎜, 상하여백 각각 20㎜, 15㎜으로 작성하며, 분류기호 및 글자크기는 아래와 같이 작성하여야 함(권고사항).",
+  "- 대 분 류 : Ⅰ. Ⅱ. Ⅲ. ...(16point 굵게)",
+  "- 세부항목 : 1. 2. 3. ...(13 point 굵게)",
+  "- 내 용 : 1-1, 1-1-1, 2, 2-1, 2-1-1, ...(13 point)",
+  "ㅇ '~할 수 있다, ~를 고려한다' 등 애매모호한 표현은 불가한 것으로 간주하여 평가함.",
+  "ㅇ 제안서에는 반드시 쪽 번호를 기입하여야 하며, 쪽 번호는 하단 중앙에 표기함.",
+  "ㅇ 제안서 겉표지는 백색으로 하며, [별지 제1호] 서식에 따라 작성함.",
+  "ㅇ 기술제안서는 원칙적으로 한글로 작성하되, 영문 약어는 최초 표기 시 “약어(원어, 한글)” 표기 후 약어를 사용함.",
+  "ㅇ ①기술제안서 I, ②기술제안서 II, ③별첨으로 구성하여, 각 항목별(①~③) 별도 PDF파일로 구분하여 제출",
+  "ㅇ 저장 파일은 PDF로 선택해야 함. ※PDF 외 형식은 제출 불가",
+  "ㅇ ①기술제안서I, ②기술제안서II, ③별첨 전자파일(PDF)을 합산한 총 용량은 300MB로 제한(개별 파일의 경우에도 100MB 초과 불가)",
+  "ㅇ 제안서I(본문)는 최대 50쪽 이내로 작성 권고",
+  "ㅇ 제안서I(본문)의 목차 순서를 준수하여 50쪽 이내 작성",
+  "【별지 제1호 서식】기술제안서 표지",
+  "(40Point)",
+  "(20Point)",
+  "(24Point)",
+  "(18Point)"
+ ],
+ "typeset": {
+  "page": "210x297",
+  "pagenum": true,
+  "limit_pages": 50,
+  "sizes": {
+   "h1": "16b",
+   "h2": "13b",
+   "h3": "13",
+   "h4": "13",
+   "normal": "13",
+   "bold": "13b"
+  },
+  "line_spacing": 160,
+  "margin": [
+   25,
+   25,
+   20,
+   15
+  ],
+  "numbering": {
+   "h1": "Ⅰ. Ⅱ. Ⅲ. ...",
+   "h2": "1. 2. 3. ...",
+   "content": "1-1, 1-1-1, 2, 2-1, 2-1-1, ..."
+  },
+  "rules": [
+   "쪽 번호: 하단 중앙",
+   "애매한 표현 금지: \"~할 수 있다\", \"~를 고려한다\" 등",
+   "영문 약어: 처음 쓸 때 \"약어(원어, 한글)\"",
+   "겉표지: 지침의 서식(예: 별지 제1호)대로"
+  ]
+ }
+}
